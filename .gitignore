@@ -1,0 +1,6 @@
+# raw data must not be uploaded (project guideline)
+cardio_train.csv
+*.csv.zip
+__pycache__/
+.ipynb_checkpoints/
+.venv/
