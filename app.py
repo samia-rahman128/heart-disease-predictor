@@ -15,8 +15,7 @@ def get_bundle():
 
 
 st.title("Heart Disease Risk Predictor")
-st.caption("CSE431 Machine Learning \u00b7 Group 03 \u00b7 Educational prototype, not a medical device. "
-           "It must not be used to diagnose, screen or guide treatment.")
+st.caption("CSE Machine Learning,")
 
 try:
     bundle = get_bundle()
